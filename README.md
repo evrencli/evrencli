@@ -3,7 +3,7 @@
 <h1>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/site/evren-logo-koyu.svg">
-    <img alt="EVREN" src="assets/site/evren-logo-acik.svg" width="300">
+    <img alt="EVREN CLI" src="assets/site/evren-logo-acik.svg" width="420">
   </picture>
 </h1>
 
