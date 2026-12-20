@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.md text diff=markdown
+*.srt text
+*.gif binary
+*.jpg binary
+*.png binary
+*.mp4 binary

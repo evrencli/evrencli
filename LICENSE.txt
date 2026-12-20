@@ -1,0 +1,42 @@
+EVREN CLI - Kullanim Lisansi (Ucretsiz, Tum Haklari Saklidir)
+Telif hakki (c) 2026 EVREN CLI gelistiricileri (github.com/evrencli)
+
+1. Izin. Bu yazilimin derlenmis surumlerini (programi) kisisel ve ticari
+   amaclarla UCRETSIZ indirip kurabilir ve kullanabilirsiniz.
+2. Kisitlamalar. Asagidakiler yazili izin olmadan yasaktir:
+   a) programi degistirmek, tersine muhendislik yapmak, kaynak koda
+      donusturmeye calismak (yururlukteki yasanin acikca izin verdigi
+      olcu disinda);
+   b) programi ya da paketlerini ucret karsiliginda satmak, kiralamak veya
+      kendi adinizla yeniden dagitmak;
+   c) bu lisans ve telif bildirimlerini kaldirmak.
+   Resmi indirme adresi: https://github.com/evrencli/evrencli/releases
+3. Ucuncu taraf bilesenler kendi lisanslarina tabidir; bkz.
+   THIRD_PARTY_LICENSES.md. Bu lisans o bilesenlerin lisanslarini kisitlamaz.
+4. Hizmet. Program EVREN API ile calisir; EVREN API'nin kullanimi kendi
+   kosullarina tabidir. EVREN CLI bagimsiz bir topluluk projesidir; SSYZ veya
+   EVREN tarafindan yayimlanmis resmi bir istemci degildir.
+5. Garanti yok. Program "OLDUGU GIBI" saglanir; acik ya da ortulu hicbir
+   garanti verilmez. Gelistiriciler, programin kullanimindan dogan hicbir
+   zarardan sorumlu tutulamaz.
+
+----------------------------------------------------------------------------
+EVREN CLI - License (Freeware, All Rights Reserved)
+Copyright (c) 2026 EVREN CLI developers (github.com/evrencli)
+
+1. Grant. You may download, install and use the compiled releases of this
+   software (the program) FREE OF CHARGE for personal and commercial purposes.
+2. Restrictions. Without written permission you may not:
+   a) modify, reverse engineer, decompile or disassemble the program (except
+      to the extent expressly permitted by applicable law);
+   b) sell, rent or redistribute the program or its packages under your own
+      name;
+   c) remove this license or copyright notices.
+   Official download location: https://github.com/evrencli/evrencli/releases
+3. Third-party components are governed by their own licenses; see
+   THIRD_PARTY_LICENSES.md. This license does not restrict them.
+4. Service. The program works with the EVREN API, whose use is subject to its
+   own terms. EVREN CLI is an independent community project and is not an
+   official client published by SSYZ or EVREN.
+5. No warranty. The program is provided "AS IS", without warranty of any
+   kind. The developers are not liable for any damages arising from its use.
