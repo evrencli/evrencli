@@ -63,21 +63,17 @@ spoken-friendly form. Designed for people with low vision.
 
 `evren --sesli` · Listening → Speech detected → Transcribing → “Working on it.”
 
-<table>
-  <tr>
-    <td width="50%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="assets/site/en/story-1-say-dark.png">
-        <img src="assets/site/en/story-1-say-light.png" width="100%" alt="Say scene: a voice waveform across the top of the evren terminal. The welcome card shows model deepseek-v4.1-flash and the default permission mode. The spoken request has been transcribed: ‘Fix the README title, then run the tests.’ (in Turkish). Below it, a ‘thinking, 1 second, esc cancel’ line and, in the input box, ‘speaking, esc interrupts’. The status line ends with ‘voice’. A bubble under the window reads ‘EVREN SPEAKS: Working on it.’ (in Turkish).">
-      </picture>
-    </td>
-    <td width="50%"><img src="assets/sesli-gorev.gif" width="100%" alt="Recording from a real session: evren in voice mode. The developer gives the task by voice; evren says ‘Working on it’ and two subagents start: one scans the form buttons, one writes button-label tests."></td>
-  </tr>
-  <tr>
-    <td><sub>Scene: the request is spoken; evren answers “Working on it.”</sub></td>
-    <td><sub><b>Heard:</b> “Work with two subagents: one scans the form, the other writes tests.” → “Working on it.” → both subagents start.</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/site/en/story-1-say-dark.png">
+    <img src="assets/site/en/story-1-say-light.png" width="720" alt="Say scene: a voice waveform across the top of the evren terminal. The welcome card shows model deepseek-v4.1-flash and the default permission mode. The spoken request has been transcribed: ‘Fix the README title, then run the tests.’ (in Turkish). Below it, a ‘thinking, 1 second, esc cancel’ line and, in the input box, ‘speaking, esc interrupts’. The status line ends with ‘voice’. A bubble under the window reads ‘EVREN SPEAKS: Working on it.’ (in Turkish).">
+  </picture>
+</p>
+<p align="center"><sub>Scene: the request is spoken; evren answers “Working on it.”</sub></p>
+<p align="center">
+    <img src="assets/sesli-gorev.gif" width="720" alt="Recording from a real session: evren in voice mode. The developer gives the task by voice; evren says ‘Working on it’ and two subagents start: one scans the form buttons, one writes button-label tests.">
+</p>
+<p align="center"><sub><b>Heard:</b> “Work with two subagents: one scans the form, the other writes tests.” → “Working on it.” → both subagents start.</sub></p>
 
 ### 02 · Split — Big jobs, split and run in parallel.
 
@@ -87,21 +83,17 @@ plain text.
 
 Work is split → 2 running · 1 queued → 1 awaiting approval → All done
 
-<table>
-  <tr>
-    <td width="50%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="assets/site/en/story-2-split-dark.png">
-        <img src="assets/site/en/story-2-split-light.png" width="100%" alt="Split scene: the request ‘Run an SEO, GEO and rich-results audit of the site.’ (in Turkish). Three subagent rows: general#1 SEO audit running, 14 seconds, 5 tools, with steps ‘read index.html’, ‘search meta src’ and ‘read robots.txt running’; general#2 GEO audit awaiting approval; general#3 rich results running, searching for application/ld+json. Activity line: ‘3 subagents: 2 running, 1 awaiting approval’. Below the window, a legend of the states: queued, running, awaiting approval, done.">
-      </picture>
-    </td>
-    <td width="50%"><img src="assets/terminal.png" width="100%" alt="The real evren interface: the user's request, a four-step plan and two subagents running in parallel (explore#1 scans the form, general#2 writes tests). At the bottom, the input box and a status line with model, permission mode, context, sandbox and voice mode."></td>
-  </tr>
-  <tr>
-    <td><sub>Scene: three subagents, one awaiting approval.</sub></td>
-    <td><sub>Real session: a four-step plan and two parallel subagents.</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/site/en/story-2-split-dark.png">
+    <img src="assets/site/en/story-2-split-light.png" width="720" alt="Split scene: the request ‘Run an SEO, GEO and rich-results audit of the site.’ (in Turkish). Three subagent rows: general#1 SEO audit running, 14 seconds, 5 tools, with steps ‘read index.html’, ‘search meta src’ and ‘read robots.txt running’; general#2 GEO audit awaiting approval; general#3 rich results running, searching for application/ld+json. Activity line: ‘3 subagents: 2 running, 1 awaiting approval’.">
+  </picture>
+</p>
+<p align="center"><sub>Scene: three subagents, one awaiting approval.</sub></p>
+<p align="center">
+    <img src="assets/terminal.png" width="720" alt="The real evren interface: the user's request, a four-step plan and two subagents running in parallel (explore#1 scans the form, general#2 writes tests). At the bottom, the input box and a status line with model, permission mode, context, sandbox and voice mode.">
+</p>
+<p align="center"><sub>Real session: a four-step plan and two parallel subagents.</sub></p>
 
 A subagent can run on a cheaper model for easy work or a stronger one for hard work; a much more expensive model asks you
 first.
@@ -113,27 +105,23 @@ such as `git push` are asked in every mode. Commands run in a sandbox: seatbelt 
 
 `evren --mode plan` · Diff preview → Yes → edited → Dangerous command: git push → No, stop
 
-<table>
-  <tr>
-    <td width="50%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="assets/site/en/story-3-approve-dark.png">
-        <img src="assets/site/en/story-3-approve-light.png" width="100%" alt="Approve scene: the request ‘Fix the README title and push the change.’ (in Turkish). README.md has been edited, plus 1 minus 1. Then a red-framed approval card: ‘Run command: git push origin main’, a sandbox note saying it can only write to the project and temp folders, and the red warning ‘Warning: pushing to a remote repository’. Options: 1. Yes, 2. Yes, always: bash(git push*), 3. No, stop (selected), 4. No, write a note to the model. Under the card: ‘Asked in every mode — even bypass.’ and a bubble ‘EVREN SPEAKS: Run command. Run: git push origin main. Do you approve? Say yes, no or always allow.’">
-      </picture>
-    </td>
-    <td width="50%"><img src="assets/sesli-onay.gif" width="100%" alt="Recording from a real session: an approval card asks to write a test file. The developer says ‘Yes’; evren answers ‘Approved’ and the subagent continues."></td>
-  </tr>
-  <tr>
-    <td><sub>Scene: <code>git push</code> is asked in every mode, and the question is read aloud.</sub></td>
-    <td><sub><b>Heard:</b> “Say yes, no, or always allow.” → “Yes.” → “Approved.”</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/site/en/story-3-approve-dark.png">
+    <img src="assets/site/en/story-3-approve-light.png" width="720" alt="Approve scene: the request ‘Fix the README title and push the change.’ (in Turkish). README.md has been edited, plus 1 minus 1. Then a red-framed approval card: ‘Run command: git push origin main’, a sandbox note saying it can only write to the project and temp folders, and the red warning ‘Warning: pushing to a remote repository’. Options: 1. Yes, 2. Yes, always: bash(git push*), 3. No, stop (selected), 4. No, write a note to the model. Under the card, a bubble ‘EVREN SPEAKS: Run command. Run: git push origin main. Do you approve? Say yes, no or always allow.’">
+  </picture>
+</p>
+<p align="center"><sub>Scene: <code>git push</code> is asked in every mode, and the question is read aloud.</sub></p>
+<p align="center">
+    <img src="assets/sesli-onay.gif" width="720" alt="Recording from a real session: an approval card asks to write a test file. The developer says ‘Yes’; evren answers ‘Approved’ and the subagent continues.">
+</p>
+<p align="center"><sub><b>Heard:</b> “Say yes, no, or always allow.” → “Yes.” → “Approved.”</sub></p>
 
 Whatever the permission mode (including `bypass`), dangerous commands such as `git push`, recursive deletes, `sudo`, remote
 `curl`/`ssh` and `… | sh` wait for your approval. In voice mode the warning is read before the question.
 
 <p align="center">
-  <img src="assets/guvenlik.gif" width="860" alt="Recording from a real session: even in bypass mode, git push opens an approval card with a ‘Warning: pushing to a remote repository’ notice. The developer says ‘No’; evren rejects the command and asks how to continue.">
+  <img src="assets/guvenlik.gif" width="720" alt="Recording from a real session: even in bypass mode, git push opens an approval card with a ‘Warning: pushing to a remote repository’ notice. The developer says ‘No’; evren rejects the command and asks how to continue.">
 </p>
 <p align="center"><sub><b>Heard:</b> “Warning: pushing to a remote repository. Run command.” → “No.” → “Denied. How should I continue?”</sub></p>
 
@@ -147,14 +135,14 @@ the session, `evren -c` picks up the last session in this project where you left
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/site/en/story-4-undo-dark.png">
-    <img src="assets/site/en/story-4-undo-light.png" width="760" alt="Undo scene: at the top, a leftover line from /undo with a restore symbol and ‘src/seo.ts’. Then ‘evren -c’ typed in the shell; the welcome card (model deepseek-v4.1-flash, default mode, project ~/projeler/site, key in the system keychain) and a green ‘Session resumed (24 messages).’ line (in Turkish). The last request is redrawn: ‘Fix the README title, add SEO meta tags.’ An empty input box and the status line follow.">
+    <img src="assets/site/en/story-4-undo-light.png" width="720" alt="Undo scene: at the top, a leftover line from /undo with a restore symbol and ‘src/seo.ts’. Then ‘evren -c’ typed in the shell; the welcome card (model deepseek-v4.1-flash, default mode, project ~/projeler/site, key in the system keychain) and a green ‘Session resumed (24 messages).’ line (in Turkish). The last request is redrawn: ‘Fix the README title, add SEO meta tags.’ An empty input box and the status line follow.">
   </picture>
 </p>
 
 #### The result: the screen reader now says the button's name
 
 <p align="center">
-  <img src="assets/voiceover-oncesi-sonrasi.gif" width="860" alt="Before: VoiceOver only says ‘Button’ on the submit button. After the fix: ‘Show password, toggle button’ and ‘Sign up, button’ (in Turkish).">
+  <img src="assets/voiceover-oncesi-sonrasi.gif" width="720" alt="Before: VoiceOver only says ‘Button’ on the submit button. After the fix: ‘Show password, toggle button’ and ‘Sign up, button’ (in Turkish).">
 </p>
 <p align="center"><sub><b>Before</b> VoiceOver: “Toggle button.” · “Button.” — <b>After</b> VoiceOver: “Show password. Toggle button.” · “Sign up. Button.”</sub></p>
 
@@ -193,14 +181,12 @@ or `devam`, and the request is never resent on its own), **project memory** (`EV
 
 Install, enter your key, then type or say what you need.
 
-| Step | What happens | Commands |
-|---|---|---|
-| **1. Install.** | A single binary, installed with a package or a portable archive. No Node, Python or other CLI required. | `sh install.sh` · `evren --version` |
-| **2. Type evren.** | Open it in your project folder. If no key is found, a three-step wizard starts: API key, default model, permission mode. The key goes to your OS keychain, not to disk. | `evren` |
-| **3. Type or say what you need.** | Write it in plain words. Or turn on voice chat: your request is sent when you stop talking and the answer is read aloud. In the full interface, <kbd>Ctrl</kbd>+<kbd>R</kbd> lets you dictate. | `evren "fix the tests"` · `evren --sesli` |
-| **4. It plans and splits the work.** | For multi-step work it keeps a task plan. Independent parts go to subagents with their own context; tasks in the same reply run in parallel. Long commands keep running in the background. | `/todos` · `/agents` · `/ps` |
-| **5. You approve.** | Before writing a file or running a command, an approval card opens and shows the change as a diff. The permission mode sets how much freedom it has; <kbd>Shift</kbd>+<kbd>Tab</kbd> cycles modes. | `/mode plan` · `/mode accept-edits` |
-| **6. It tests and sums up.** | It runs your tests and summarises what it did. Review the diff; if you don't like it, undo the last turn with one command. Pick up where you left off tomorrow. | `/diff` · `/undo` · `evren -c` |
+1. **Install.** A single binary, installed with a package or a portable archive. No Node, Python or other CLI required.<br>`sh install.sh` · `evren --version`
+2. **Type evren.** Open it in your project folder. If no key is found, a three-step wizard starts: API key, default model, permission mode. The key goes to your OS keychain, not to disk.<br>`evren`
+3. **Type or say what you need.** Write it in plain words. Or turn on voice chat: your request is sent when you stop talking and the answer is read aloud. In the full interface, <kbd>Ctrl</kbd>+<kbd>R</kbd> lets you dictate.<br>`evren "fix the tests"` · `evren --sesli`
+4. **It plans and splits the work.** For multi-step work it keeps a task plan. Independent parts go to subagents with their own context; tasks in the same reply run in parallel. Long commands keep running in the background.<br>`/todos` · `/agents` · `/ps`
+5. **You approve.** Before writing a file or running a command, an approval card opens and shows the change as a diff. The permission mode sets how much freedom it has; <kbd>Shift</kbd>+<kbd>Tab</kbd> cycles modes.<br>`/mode plan` · `/mode accept-edits`
+6. **It tests and sums up.** It runs your tests and summarises what it did. Review the diff; if you don't like it, undo the last turn with one command. Pick up where you left off tomorrow.<br>`/diff` · `/undo` · `evren -c`
 
 <p align="center">
   <picture>
@@ -213,7 +199,7 @@ Install, enter your key, then type or say what you need.
 shown as a coloured diff on the approval card.
 
 <p align="center">
-  <img src="assets/kirmizi-yesil.gif" width="860" alt="Recording from a real session: first a red test run: FAILED, three buttons have no accessible name. Then a diff in index.html adding aria-label to three buttons. Finally a green run: 5 tests passed.">
+  <img src="assets/kirmizi-yesil.gif" width="720" alt="Recording from a real session: first a red test run: FAILED, three buttons have no accessible name. Then a diff in index.html adding aria-label to three buttons. Finally a green run: 5 tests passed.">
 </p>
 <p align="center"><sub>Red: 3 buttons without an accessible name → <code>index.html</code> fix → green: 5 tests passed.</sub></p>
 

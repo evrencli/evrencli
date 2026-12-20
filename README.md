@@ -62,21 +62,17 @@ seslendirir. Görme güçlüğü olan kullanıcılar için tasarlandı.
 
 `evren --sesli` · Dinliyor → Konuşma algılandı → Çözümleniyor → “Çalışıyorum.”
 
-<table>
-  <tr>
-    <td width="50%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="assets/site/hikaye-1-soyle-koyu.png">
-        <img src="assets/site/hikaye-1-soyle-acik.png" width="100%" alt="Söyle sahnesi: evren terminalinin üstünde bir ses dalgası göstergesi. Karşılama kartında model deepseek-v4.1-flash ve default izin modu. Kullanıcının söylediği istek yazıya dökülmüş: ‘README başlığını düzelt, sonra testleri çalıştır.’ Altında ‘düşünüyor, 1 saniye, esc iptal’ ve giriş kutusunda ‘konuşuyor, esc keser’. Durum satırının sonunda ‘sesli’ yazıyor. Pencerenin altındaki baloncukta ‘EVREN SESLENDİRİR: Çalışıyorum.’">
-      </picture>
-    </td>
-    <td width="50%"><img src="assets/sesli-gorev.gif" width="100%" alt="Gerçek oturumdan kayıt: terminalde evren sesli modda. Geliştirici görevi sesle veriyor; evren ‘Çalışıyorum’ diyor ve iki alt ajan başlıyor: Form düğmelerini tara ve Düğme etiketi testleri yaz."></td>
-  </tr>
-  <tr>
-    <td><sub>Sahne: istek sesle verilir, evren “Çalışıyorum.” diye yanıtlar.</sub></td>
-    <td><sub><b>Duyulan:</b> Mert: “İki alt ajanla çalış: biri formu tarasın, diğeri test yazsın.” · evren: “Çalışıyorum.” · “Form düğmelerini tara ve Düğme etiketi testleri yaz ajanları başladı.”</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/site/hikaye-1-soyle-koyu.png">
+    <img src="assets/site/hikaye-1-soyle-acik.png" width="720" alt="Söyle sahnesi: evren terminalinin üstünde bir ses dalgası göstergesi. Karşılama kartında model deepseek-v4.1-flash ve default izin modu. Kullanıcının söylediği istek yazıya dökülmüş: ‘README başlığını düzelt, sonra testleri çalıştır.’ Altında ‘düşünüyor, 1 saniye, esc iptal’ ve giriş kutusunda ‘konuşuyor, esc keser’. Durum satırının sonunda ‘sesli’ yazıyor. Pencerenin altındaki baloncukta ‘EVREN SESLENDİRİR: Çalışıyorum.’">
+  </picture>
+</p>
+<p align="center"><sub>Sahne: istek sesle verilir, evren “Çalışıyorum.” diye yanıtlar.</sub></p>
+<p align="center">
+    <img src="assets/sesli-gorev.gif" width="720" alt="Gerçek oturumdan kayıt: terminalde evren sesli modda. Geliştirici görevi sesle veriyor; evren ‘Çalışıyorum’ diyor ve iki alt ajan başlıyor: Form düğmelerini tara ve Düğme etiketi testleri yaz.">
+</p>
+<p align="center"><sub><b>Duyulan:</b> Mert: “İki alt ajanla çalış: biri formu tarasın, diğeri test yazsın.” · evren: “Çalışıyorum.” · “Form düğmelerini tara ve Düğme etiketi testleri yaz ajanları başladı.”</sub></p>
 
 ### 02 · Böl — Büyük işi böler. Paralel yürütür.
 
@@ -85,21 +81,17 @@ adımları ana ekrana canlı akar, onay bekleyen hemen öne çıkar. `/ps` hepsi
 
 İş bölünür → 2 çalışıyor · 1 sırada → 1 onay bekliyor → Hepsi bitti
 
-<table>
-  <tr>
-    <td width="50%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="assets/site/hikaye-2-bol-koyu.png">
-        <img src="assets/site/hikaye-2-bol-acik.png" width="100%" alt="Böl sahnesi: istek ‘Sitenin SEO, GEO ve zengin sonuç denetimini yap.’ Üç alt ajan satırı: general#1 SEO denetimi çalışıyor, 14 saniye, 5 araç, altında ‘Oku index.html’, ‘Ara meta src’ ve ‘Oku robots.txt çalışıyor’ adımları; general#2 GEO denetimi onay bekliyor; general#3 Rich sonuçlar çalışıyor, ‘Ara application/ld+json src’. Etkinlik satırı: ‘3 alt ajan: 2 çalışıyor, 1 onay bekliyor’. Altta durum renkleri açıklaması: sırada, çalışıyor, onay bekliyor, bitti.">
-      </picture>
-    </td>
-    <td width="50%"><img src="assets/terminal.png" width="100%" alt="Gerçek evren arayüzü: kullanıcının isteği, dört adımlı plan ve paralel çalışan iki alt ajan (explore#1 formu tarıyor, general#2 test yazıyor). Altta giriş kutusu ve model, izin modu, bağlam, sandbox ve sesli mod bilgisini gösteren durum satırı."></td>
-  </tr>
-  <tr>
-    <td><sub>Sahne: üç alt ajan, biri onay bekliyor.</sub></td>
-    <td><sub>Gerçek oturum: dört adımlı plan ve iki paralel alt ajan.</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/site/hikaye-2-bol-koyu.png">
+    <img src="assets/site/hikaye-2-bol-acik.png" width="720" alt="Böl sahnesi: istek ‘Sitenin SEO, GEO ve zengin sonuç denetimini yap.’ Üç alt ajan satırı: general#1 SEO denetimi çalışıyor, 14 saniye, 5 araç, altında ‘Oku index.html’, ‘Ara meta src’ ve ‘Oku robots.txt çalışıyor’ adımları; general#2 GEO denetimi onay bekliyor; general#3 Rich sonuçlar çalışıyor, ‘Ara application/ld+json src’. Etkinlik satırı: ‘3 alt ajan: 2 çalışıyor, 1 onay bekliyor’.">
+  </picture>
+</p>
+<p align="center"><sub>Sahne: üç alt ajan, biri onay bekliyor.</sub></p>
+<p align="center">
+    <img src="assets/terminal.png" width="720" alt="Gerçek evren arayüzü: kullanıcının isteği, dört adımlı plan ve paralel çalışan iki alt ajan (explore#1 formu tarıyor, general#2 test yazıyor). Altta giriş kutusu ve model, izin modu, bağlam, sandbox ve sesli mod bilgisini gösteren durum satırı.">
+</p>
+<p align="center"><sub>Gerçek oturum: dört adımlı plan ve iki paralel alt ajan.</sub></p>
 
 Alt ajan kolay iş için daha ucuz, zor iş için daha güçlü bir modelle çalıştırılabilir; çok daha pahalı bir model seçilirse
 önce size sorulur.
@@ -111,27 +103,23 @@ Onay gereken araç çağrısında giriş kutusunun yerine dört seçenekli kart 
 
 `evren --mode plan` · Diff önizlemesi → Evet → düzenlendi → Tehlikeli komut: git push → Hayır, dur
 
-<table>
-  <tr>
-    <td width="50%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="assets/site/hikaye-3-onayla-koyu.png">
-        <img src="assets/site/hikaye-3-onayla-acik.png" width="100%" alt="Onayla sahnesi: istek ‘README başlığını düzelt ve değişikliği gönder.’ README.md düzenlenmiş, artı 1 eksi 1. Ardından kırmızı çerçeveli onay kartı: ‘Komut çalıştırma: git push origin main’, ‘sandbox: yalnız proje dizinine ve geçici dizinlere yazabilir’ ve kırmızı uyarı ‘Dikkat: uzak depoya gönderme’. Seçenekler: 1. Evet, 2. Evet, hep: bash(git push*), 3. Hayır, dur (seçili), 4. Hayır, modele not yaz. Kartın altında ‘Her modda sorulur — bypass'ta bile.’ notu ve ‘EVREN SESLENDİRİR: Komut çalıştırma. Çalıştır: git push origin main. Onaylıyor musunuz? Evet, hayır ya da hep izin ver deyin.’ baloncuğu.">
-      </picture>
-    </td>
-    <td width="50%"><img src="assets/sesli-onay.gif" width="100%" alt="Gerçek oturumdan kayıt: onay kartında bir test dosyasının yazılması soruluyor. Geliştirici ‘Evet’ diyor, evren ‘Onaylandı’ yanıtını veriyor ve alt ajan çalışmaya devam ediyor."></td>
-  </tr>
-  <tr>
-    <td><sub>Sahne: <code>git push</code> her modda sorulur, soru sesli okunur.</sub></td>
-    <td><sub><b>Duyulan:</b> evren: “Evet, hayır ya da hep izin ver deyin.” · Mert: “Evet.” · evren: “Onaylandı.”</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/site/hikaye-3-onayla-koyu.png">
+    <img src="assets/site/hikaye-3-onayla-acik.png" width="720" alt="Onayla sahnesi: istek ‘README başlığını düzelt ve değişikliği gönder.’ README.md düzenlenmiş, artı 1 eksi 1. Ardından kırmızı çerçeveli onay kartı: ‘Komut çalıştırma: git push origin main’, ‘sandbox: yalnız proje dizinine ve geçici dizinlere yazabilir’ ve kırmızı uyarı ‘Dikkat: uzak depoya gönderme’. Seçenekler: 1. Evet, 2. Evet, hep: bash(git push*), 3. Hayır, dur (seçili), 4. Hayır, modele not yaz. Kartın altında ‘EVREN SESLENDİRİR: Komut çalıştırma. Çalıştır: git push origin main. Onaylıyor musunuz? Evet, hayır ya da hep izin ver deyin.’ baloncuğu.">
+  </picture>
+</p>
+<p align="center"><sub>Sahne: <code>git push</code> her modda sorulur, soru sesli okunur.</sub></p>
+<p align="center">
+    <img src="assets/sesli-onay.gif" width="720" alt="Gerçek oturumdan kayıt: onay kartında bir test dosyasının yazılması soruluyor. Geliştirici ‘Evet’ diyor, evren ‘Onaylandı’ yanıtını veriyor ve alt ajan çalışmaya devam ediyor.">
+</p>
+<p align="center"><sub><b>Duyulan:</b> evren: “Evet, hayır ya da hep izin ver deyin.” · Mert: “Evet.” · evren: “Onaylandı.”</sub></p>
 
 İzin modu ne olursa olsun (`bypass` dahil) `git push`, özyinelemeli silme, `sudo`, uzak `curl`/`ssh`, `… | sh` gibi tehlikeli
 komutlar çalışmadan önce onayınızı bekler. Sesli modda tehlike uyarısı sorudan önce okunur.
 
 <p align="center">
-  <img src="assets/guvenlik.gif" width="860" alt="Gerçek oturumdan kayıt: bypass modunda bile git push için onay kartı açılıyor ve ‘Dikkat: uzak depoya gönderme’ uyarısı görünüyor. Geliştirici ‘Hayır’ diyor; evren komutu reddediyor ve nasıl devam edeceğini soruyor.">
+  <img src="assets/guvenlik.gif" width="720" alt="Gerçek oturumdan kayıt: bypass modunda bile git push için onay kartı açılıyor ve ‘Dikkat: uzak depoya gönderme’ uyarısı görünüyor. Geliştirici ‘Hayır’ diyor; evren komutu reddediyor ve nasıl devam edeceğini soruyor.">
 </p>
 <p align="center"><sub><b>Duyulan:</b> evren: “Dikkat: uzak depoya gönderme. Komut çalıştırma.” · Mert: “Hayır.” · evren: “Reddedildi. Nasıl devam edeyim?”</sub></p>
 
@@ -145,14 +133,14 @@ bile `evren -c` bu projedeki son oturuma kaldığı yerden devam eder.
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/site/hikaye-4-geri-al-koyu.png">
-    <img src="assets/site/hikaye-4-geri-al-acik.png" width="760" alt="Geri al sahnesi: üstte /undo çıktısından kalan ‘src/seo.ts’ satırı geri alma simgesiyle. Ardından kabukta ‘evren -c’ yazılmış; karşılama kartı (model deepseek-v4.1-flash, default mod, proje ~/projeler/site, anahtar sistem kasası) ve yeşil ‘Oturum devam ettirildi (24 mesaj).’ satırı. Son istek yeniden çizilmiş: ‘README başlığını düzelt, SEO meta etiketlerini ekle.’ Altta boş giriş kutusu ve durum satırı.">
+    <img src="assets/site/hikaye-4-geri-al-acik.png" width="720" alt="Geri al sahnesi: üstte /undo çıktısından kalan ‘src/seo.ts’ satırı geri alma simgesiyle. Ardından kabukta ‘evren -c’ yazılmış; karşılama kartı (model deepseek-v4.1-flash, default mod, proje ~/projeler/site, anahtar sistem kasası) ve yeşil ‘Oturum devam ettirildi (24 mesaj).’ satırı. Son istek yeniden çizilmiş: ‘README başlığını düzelt, SEO meta etiketlerini ekle.’ Altta boş giriş kutusu ve durum satırı.">
   </picture>
 </p>
 
 #### Sonuç: ekran okuyucu artık düğmenin adını söylüyor
 
 <p align="center">
-  <img src="assets/voiceover-oncesi-sonrasi.gif" width="860" alt="Önce: VoiceOver gönder düğmesinde yalnızca ‘Düğme’ diyor. Sonra: aynı form düzeltildikten sonra ‘Şifreyi göster, aç veya kapat düğmesi’ ve ‘Kayıt ol, düğme’ diyor.">
+  <img src="assets/voiceover-oncesi-sonrasi.gif" width="720" alt="Önce: VoiceOver gönder düğmesinde yalnızca ‘Düğme’ diyor. Sonra: aynı form düzeltildikten sonra ‘Şifreyi göster, aç veya kapat düğmesi’ ve ‘Kayıt ol, düğme’ diyor.">
 </p>
 <p align="center"><sub><b>Önce</b> VoiceOver: “Aç veya kapat düğmesi.” · “Düğme.” — <b>Sonra</b> VoiceOver: “Şifreyi göster. Aç veya kapat düğmesi.” · “Kayıt ol. Düğme.”</sub></p>
 
@@ -191,14 +179,12 @@ Hepsi aşağıdaki katalogda.
 
 Kurun, anahtarınızı girin, isteğinizi yazın ya da söyleyin.
 
-| Adım | Ne olur | Komutlar |
-|---|---|---|
-| **1. Kurun.** | Tek ikili; paketle ya da taşınabilir arşivle kurulur. Node, Python ya da başka bir CLI gerekmez. | `sh install.sh` · `evren --version` |
-| **2. evren yazın.** | Proje dizininizde açın. Anahtar bulunamazsa üç adımlı sihirbaz başlar: API anahtarı, varsayılan model, izin modu. Anahtar işletim sistemi kasasına yazılır, diske değil. | `evren` |
-| **3. İsteğinizi yazın ya da söyleyin.** | Türkçe yazın. Ya da sesli sohbet modunu açın: susunca isteğiniz gönderilir, yanıt sesli okunur. Tam arayüzde <kbd>Ctrl</kbd>+<kbd>R</kbd> ile sesle yazabilirsiniz. | `evren "testleri düzelt"` · `evren --sesli` |
-| **4. Planlar, işi alt ajanlara böler.** | Çok adımlı işlerde görev planı tutar. Bağımsız parçaları kendi bağlamı olan alt ajanlara verir; aynı yanıttaki görevler paralel çalışır. Uzun komutlar arka planda sürer. | `/todos` · `/agents` · `/ps` |
-| **5. Siz onaylarsınız.** | Dosya yazmadan ya da komut çalıştırmadan önce onay kartı açılır ve değişikliği diff olarak gösterir. Ne kadar serbest bırakacağınızı izin modu belirler; <kbd>Shift</kbd>+<kbd>Tab</kbd> ile de geçilir. | `/mode plan` · `/mode accept-edits` |
-| **6. Test eder, özetler.** | Testleri çalıştırır ve ne yaptığını özetler. Farkı inceleyin; beğenmezseniz son tur tek komutla geri alınır. Yarın kaldığınız yerden sürdürün. | `/diff` · `/undo` · `evren -c` |
+1. **Kurun.** Tek ikili; paketle ya da taşınabilir arşivle kurulur. Node, Python ya da başka bir CLI gerekmez.<br>`sh install.sh` · `evren --version`
+2. **evren yazın.** Proje dizininizde açın. Anahtar bulunamazsa üç adımlı sihirbaz başlar: API anahtarı, varsayılan model, izin modu. Anahtar işletim sistemi kasasına yazılır, diske değil.<br>`evren`
+3. **İsteğinizi yazın ya da söyleyin.** Türkçe yazın. Ya da sesli sohbet modunu açın: susunca isteğiniz gönderilir, yanıt sesli okunur. Tam arayüzde <kbd>Ctrl</kbd>+<kbd>R</kbd> ile sesle yazabilirsiniz.<br>`evren "testleri düzelt"` · `evren --sesli`
+4. **Planlar, işi alt ajanlara böler.** Çok adımlı işlerde görev planı tutar. Bağımsız parçaları kendi bağlamı olan alt ajanlara verir; aynı yanıttaki görevler paralel çalışır. Uzun komutlar arka planda sürer.<br>`/todos` · `/agents` · `/ps`
+5. **Siz onaylarsınız.** Dosya yazmadan ya da komut çalıştırmadan önce onay kartı açılır ve değişikliği diff olarak gösterir. Ne kadar serbest bırakacağınızı izin modu belirler; <kbd>Shift</kbd>+<kbd>Tab</kbd> ile de geçilir.<br>`/mode plan` · `/mode accept-edits`
+6. **Test eder, özetler.** Testleri çalıştırır ve ne yaptığını özetler. Farkı inceleyin; beğenmezseniz son tur tek komutla geri alınır. Yarın kaldığınız yerden sürdürün.<br>`/diff` · `/undo` · `evren -c`
 
 <p align="center">
   <picture>
@@ -211,7 +197,7 @@ Kurun, anahtarınızı girin, isteğinizi yazın ya da söyleyin.
 çalıştırır. Dosya değişiklikleri onay kartında renkli diff olarak gösterilir.
 
 <p align="center">
-  <img src="assets/kirmizi-yesil.gif" width="860" alt="Gerçek oturumdan kayıt: önce kırmızı test sonucu: FAILED, üç düğmede erişilebilir ad yok. Sonra index.html dosyasında üç düğmeye aria-label ekleyen diff. Son olarak yeşil sonuç: 5 test geçti.">
+  <img src="assets/kirmizi-yesil.gif" width="720" alt="Gerçek oturumdan kayıt: önce kırmızı test sonucu: FAILED, üç düğmede erişilebilir ad yok. Sonra index.html dosyasında üç düğmeye aria-label ekleyen diff. Son olarak yeşil sonuç: 5 test geçti.">
 </p>
 <p align="center"><sub>Kırmızı: 3 düğmenin erişilebilir adı yok → <code>index.html</code> düzeltmesi → yeşil: 5 test geçti.</sub></p>
 
