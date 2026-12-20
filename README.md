@@ -24,7 +24,7 @@ Projenizi okur, onayınızla düzenler, komut çalıştırır. Tek bir ikili dos
 
 <div align="center">
 
-https://github.com/user-attachments/assets/ecedc479-c300-4902-b30e-86a211fb69d9
+https://github.com/user-attachments/assets/7185aac7-cefb-49b1-b0b5-9b9a8c279c68
 
 ▶ Yukarıdaki oynatıcıda izleyin (3 dk, Türkçe, altyazı videoya yakılı) · [1080p tam kalite indir](media/evren-tanitim.mp4) · [Altyazı dosyası (SRT)](media/evren-tanitim.srt)<br>
 <sub>Videodaki kişi ve sesler yapay zekâ ile üretilmiştir; terminal ekran kayıtları gerçektir (macOS).</sub>

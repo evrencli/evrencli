@@ -25,7 +25,7 @@ Reads your project, edits with your approval, runs commands. A single binary; no
 
 <div align="center">
 
-https://github.com/user-attachments/assets/ecedc479-c300-4902-b30e-86a211fb69d9
+https://github.com/user-attachments/assets/7185aac7-cefb-49b1-b0b5-9b9a8c279c68
 
 ▶ Play it above (3 min, Turkish audio, burned-in Turkish subtitles) · [Download 1080p](media/evren-tanitim.mp4) · [Subtitle file (SRT)](media/evren-tanitim.srt)<br>
 <sub>The people and voices in the video are AI-generated; the terminal screen recordings are real (macOS).</sub>
