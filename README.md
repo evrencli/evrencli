@@ -28,7 +28,7 @@ evren, projenizi okuyan, düzenleyen ve komut çalıştıran tek bir ikili. Kuru
 > Kendi EVREN API anahtarınızla çalışır. Kullandığınız model çağrıları hesabınızdan kredi harcar.
 
 > [!IMPORTANT]
-> Bu bir **alfa** sürümüdür (`0.2.0-alpha.9.2`). Komutlar, ayarlar ve davranışlar sonraki sürümlerde değişebilir;
+> Bu bir **alfa** sürümüdür (`0.2.0-alpha.9.3`). Komutlar, ayarlar ve davranışlar sonraki sürümlerde değişebilir;
 > ayrıntılar [Bilinen sınırlar](#bilinen-sınırlar) bölümünde.
 
 <div align="center">
@@ -99,7 +99,7 @@ Alt ajan kolay iş için daha ucuz, zor iş için daha güçlü bir modelle çal
 ### 03 · Onayla — Sizden habersiz hiçbir şey olmaz.
 
 Onay gereken araç çağrısında giriş kutusunun yerine dört seçenekli kart açılır; dosya değişikliğinde diff görürsünüz.
-`git push` gibi tehlikeli komutlar her modda sorulur. Komutlar sandbox'ta çalışır: macOS'ta seatbelt, Linux'ta bubblewrap.
+`git push` gibi tehlikeli komutlar her modda sorulur. Komutlar sandbox'ta çalışır: macOS'ta seatbelt, Linux'ta bubblewrap (Windows'ta sandbox yok).
 
 `evren --mode plan` · Diff önizlemesi → Evet → düzenlendi → Tehlikeli komut: git push → Hayır, dur
 
@@ -211,7 +211,7 @@ kısayolla. Açmak için kategori adına tıklayın.
 
 _Tek ikili evren. Paketle ya da taşınabilir arşivle kurulur; Node, Python ya da başka bir CLI gerekmez._
 
-- **Paketle veya arşivle kurulum**: macOS `.pkg`, Debian/Ubuntu `.deb` ya da taşınabilir arşivdeki `install.sh` ile kurulur.
+- **Paketle veya arşivle kurulum**: macOS `.pkg`, Debian/Ubuntu `.deb`, Windows `.msi` ya da taşınabilir arşivdeki kurucuyla kurulur.
 - **Kaldırma**: Kurulum yöntemine göre kaldırıcı; ~/.evren dizinine dokunulmaz. — `evren logout`
 - **Sürüm ve yardım**: evren --version sürümü, evren --help ve evren &lt;alt komut&gt; --help kullanımı gösterir. — `evren help` `--version` `-V` `--help` `-h`
 
@@ -490,12 +490,28 @@ _Anahtar diske yazılmaz, gizli değerler maskelenir, telemetri yoktur; model ve
 
 Tek ikili; paketle ya da taşınabilir arşivle kurulur. Paketler [GitHub Releases](https://github.com/evrencli/evrencli/releases/latest) sayfasındadır.
 
+**Tek satırla kurulum:**
+
+```sh
+# macOS, Linux
+curl -fsSL https://evrencli.github.io/install.sh | sh
+```
+
+```powershell
+# Windows (PowerShell)
+irm https://evrencli.github.io/install.ps1 | iex
+```
+
+**Ya da dosyayı kendiniz indirin:**
+
 | Sistem | Paket | Taşınabilir arşiv |
 |---|---|---|
-| macOS, Apple Silicon (M1 ve sonrası, macOS 11+) | [`evren-0.2.0-alpha.9.2-aarch64-apple-darwin.pkg`](https://github.com/evrencli/evrencli/releases/latest/download/evren-0.2.0-alpha.9.2-aarch64-apple-darwin.pkg) | [`evren-0.2.0-alpha.9.2-aarch64-apple-darwin.tar.gz`](https://github.com/evrencli/evrencli/releases/latest/download/evren-0.2.0-alpha.9.2-aarch64-apple-darwin.tar.gz) |
-| Linux x86_64 (glibc 2.30+: Debian 11+, Ubuntu 20.04+ …) | [`evren-0.2.0-alpha.9.2-x86_64-unknown-linux-gnu.deb`](https://github.com/evrencli/evrencli/releases/latest/download/evren-0.2.0-alpha.9.2-x86_64-unknown-linux-gnu.deb) | [`evren-0.2.0-alpha.9.2-x86_64-unknown-linux-gnu.tar.gz`](https://github.com/evrencli/evrencli/releases/latest/download/evren-0.2.0-alpha.9.2-x86_64-unknown-linux-gnu.tar.gz) |
-| Linux arm64 (aynı dağıtımlar) | [`evren-0.2.0-alpha.9.2-aarch64-unknown-linux-gnu.deb`](https://github.com/evrencli/evrencli/releases/latest/download/evren-0.2.0-alpha.9.2-aarch64-unknown-linux-gnu.deb) | [`evren-0.2.0-alpha.9.2-aarch64-unknown-linux-gnu.tar.gz`](https://github.com/evrencli/evrencli/releases/latest/download/evren-0.2.0-alpha.9.2-aarch64-unknown-linux-gnu.tar.gz) |
-| macOS Intel, Windows | Bu sürümde yok | — |
+| macOS, Apple Silicon (M1 ve sonrası, macOS 11+) | [`evren-0.2.0-alpha.9.3-aarch64-apple-darwin.pkg`](https://github.com/evrencli/evrencli/releases/latest/download/evren-0.2.0-alpha.9.3-aarch64-apple-darwin.pkg) | [`evren-0.2.0-alpha.9.3-aarch64-apple-darwin.tar.gz`](https://github.com/evrencli/evrencli/releases/latest/download/evren-0.2.0-alpha.9.3-aarch64-apple-darwin.tar.gz) |
+| macOS, Intel (macOS 11+) | [`evren-0.2.0-alpha.9.3-x86_64-apple-darwin.pkg`](https://github.com/evrencli/evrencli/releases/latest/download/evren-0.2.0-alpha.9.3-x86_64-apple-darwin.pkg) | [`evren-0.2.0-alpha.9.3-x86_64-apple-darwin.tar.gz`](https://github.com/evrencli/evrencli/releases/latest/download/evren-0.2.0-alpha.9.3-x86_64-apple-darwin.tar.gz) |
+| Linux x86_64 (glibc 2.30+: Debian 11+, Ubuntu 20.04+ …) | [`evren-0.2.0-alpha.9.3-x86_64-unknown-linux-gnu.deb`](https://github.com/evrencli/evrencli/releases/latest/download/evren-0.2.0-alpha.9.3-x86_64-unknown-linux-gnu.deb) | [`evren-0.2.0-alpha.9.3-x86_64-unknown-linux-gnu.tar.gz`](https://github.com/evrencli/evrencli/releases/latest/download/evren-0.2.0-alpha.9.3-x86_64-unknown-linux-gnu.tar.gz) |
+| Linux arm64 (aynı dağıtımlar) | [`evren-0.2.0-alpha.9.3-aarch64-unknown-linux-gnu.deb`](https://github.com/evrencli/evrencli/releases/latest/download/evren-0.2.0-alpha.9.3-aarch64-unknown-linux-gnu.deb) | [`evren-0.2.0-alpha.9.3-aarch64-unknown-linux-gnu.tar.gz`](https://github.com/evrencli/evrencli/releases/latest/download/evren-0.2.0-alpha.9.3-aarch64-unknown-linux-gnu.tar.gz) |
+| Windows x64 (Windows 10/11) | [`evren-0.2.0-alpha.9.3-x86_64-pc-windows-msvc.msi`](https://github.com/evrencli/evrencli/releases/latest/download/evren-0.2.0-alpha.9.3-x86_64-pc-windows-msvc.msi) | [`evren-0.2.0-alpha.9.3-x86_64-pc-windows-msvc.zip`](https://github.com/evrencli/evrencli/releases/latest/download/evren-0.2.0-alpha.9.3-x86_64-pc-windows-msvc.zip) |
+| Windows ARM64 (deneysel) | [`evren-0.2.0-alpha.9.3-aarch64-pc-windows-msvc.msi`](https://github.com/evrencli/evrencli/releases/latest/download/evren-0.2.0-alpha.9.3-aarch64-pc-windows-msvc.msi) | [`evren-0.2.0-alpha.9.3-aarch64-pc-windows-msvc.zip`](https://github.com/evrencli/evrencli/releases/latest/download/evren-0.2.0-alpha.9.3-aarch64-pc-windows-msvc.zip) |
 
 ### 1. İndirdiğiniz dosyayı doğrulayın
 
@@ -509,7 +525,12 @@ grep 'aarch64-apple-darwin.pkg$' SHA256SUMS.txt | shasum -a 256 -c
 grep 'x86_64-unknown-linux-gnu.deb$' SHA256SUMS.txt | sha256sum -c
 ```
 
-Çıktıda `OK` görmelisiniz. Linux'ta indirdiğiniz tüm dosyaları birden denetlemek için:
+```powershell
+# Windows
+(Get-FileHash evren-0.2.0-alpha.9.3-x86_64-pc-windows-msvc.msi).Hash -eq (Select-String 'x86_64-pc-windows-msvc.msi$' SHA256SUMS.txt).Line.Split()[0]
+```
+
+Çıktıda `OK` (Windows'ta `True`) görmelisiniz. Linux'ta indirdiğiniz tüm dosyaları birden denetlemek için:
 `sha256sum -c --ignore-missing SHA256SUMS.txt`.
 
 ### 2a. macOS
@@ -517,7 +538,7 @@ grep 'x86_64-unknown-linux-gnu.deb$' SHA256SUMS.txt | sha256sum -c
 **Paketle (önerilen):** `.pkg` dosyasını çift tıklayın ya da terminalden kurun:
 
 ```sh
-sudo installer -pkg evren-0.2.0-alpha.9.2-aarch64-apple-darwin.pkg -target /
+sudo installer -pkg evren-0.2.0-alpha.9.3-aarch64-apple-darwin.pkg -target /   # Intel Mac için x86_64 dosyası
 ```
 
 `evren`, `/usr/local/bin/evren` olarak kurulur.
@@ -531,8 +552,8 @@ sudo installer -pkg evren-0.2.0-alpha.9.2-aarch64-apple-darwin.pkg -target /
 **Arşivle (yönetici izni gerekmez):**
 
 ```sh
-tar xzf evren-0.2.0-alpha.9.2-aarch64-apple-darwin.tar.gz
-cd evren-0.2.0-alpha.9.2-aarch64-apple-darwin
+tar xzf evren-0.2.0-alpha.9.3-aarch64-apple-darwin.tar.gz
+cd evren-0.2.0-alpha.9.3-aarch64-apple-darwin
 sh install.sh            # ~/.local/bin/evren; PATH satırını kabuk dosyanıza bir kez ekler
 ```
 
@@ -541,7 +562,7 @@ sh install.sh            # ~/.local/bin/evren; PATH satırını kabuk dosyanıza
 **Debian / Ubuntu paketi:**
 
 ```sh
-sudo apt install ./evren-0.2.0-alpha.9.2-x86_64-unknown-linux-gnu.deb   # arm64 için aarch64 dosyası
+sudo apt install ./evren-0.2.0-alpha.9.3-x86_64-unknown-linux-gnu.deb   # arm64 için aarch64 dosyası
 ```
 
 `apt`, ses için gereken `libasound2` (Ubuntu 24.04 ve sonrasında `libasound2t64`) bağımlılığını kendisi kurar.
@@ -549,26 +570,58 @@ sudo apt install ./evren-0.2.0-alpha.9.2-x86_64-unknown-linux-gnu.deb   # arm64 
 **Arşivle (diğer dağıtımlar, yönetici izni gerekmez):**
 
 ```sh
-tar xzf evren-0.2.0-alpha.9.2-x86_64-unknown-linux-gnu.tar.gz
-cd evren-0.2.0-alpha.9.2-x86_64-unknown-linux-gnu
+tar xzf evren-0.2.0-alpha.9.3-x86_64-unknown-linux-gnu.tar.gz
+cd evren-0.2.0-alpha.9.3-x86_64-unknown-linux-gnu
 sh install.sh            # ~/.local/bin/evren
 ```
 
 Arşivle kurduğunuzda ALSA kitaplığının yüklü olması gerekir (`libasound2`; Fedora'da `alsa-lib`). Komut sandbox'ı için
 `bubblewrap` paketini kurmanız önerilir.
 
+### 2c. Windows
+
+**Tek satırla (önerilen, yönetici izni gerekmez):** PowerShell'de çalıştırın. Paketi indirir, SHA256 ile doğrular, PATH'e ekler:
+
+```powershell
+irm https://evrencli.github.io/install.ps1 | iex
+```
+
+**Paketle:** `.msi` dosyasını çift tıklayın ya da terminalden kurun (yönetici izni ister):
+
+```powershell
+msiexec /i evren-0.2.0-alpha.9.3-x86_64-pc-windows-msvc.msi
+```
+
+**Arşivle (yönetici izni gerekmez):**
+
+```powershell
+Expand-Archive evren-0.2.0-alpha.9.3-x86_64-pc-windows-msvc.zip .
+cd evren-0.2.0-alpha.9.3-x86_64-pc-windows-msvc
+powershell -ExecutionPolicy Bypass -File .\install.ps1
+```
+
+> [!WARNING]
+> Windows paketleri henüz imzalı değildir; Windows “bilinmeyen yayıncı” uyarısı gösterebilir. Yalnız SHA256 doğrulaması
+> başarılıysa devam edin. ARM64 paketleri gerçek bir ARM cihazda denenmedi.
+
+Tek satırla ya da arşivle kurulan sürümü kaldırmak için:
+
+```powershell
+& ([scriptblock]::Create((irm https://evrencli.github.io/install.ps1))) -Uninstall
+```
+
 ### 3. Kurulumu denetleyin
 
 **Yeni bir terminal açın** (PATH değişikliği yalnız yeni terminalde görünür):
 
 ```sh
-evren --version          # evren 0.2.0-alpha.9.2
+evren --version          # evren 0.2.0-alpha.9.3
 evren doctor             # ortam denetimi; ağa çıkmaz
 ```
 
 `install.sh` seçenekleri: `--prefix DİZİN`, `--no-modify-path`, `--dry-run`, `--upgrade`, `--uninstall`.
 Kaldırma: macOS paketinde `sudo sh /usr/local/share/evren/uninstall.sh`, Linux paketinde `sudo apt remove evren`,
-arşivde `sh install.sh --uninstall`. `~/.evren` dizini silinmez;
+arşivde `sh install.sh --uninstall`; Windows'ta .msi için Ayarlar › Uygulamalar, arşiv için `install.ps1 -Uninstall`. `~/.evren` dizini silinmez;
 önce `evren logout` çalıştırmanız önerilir.
 
 ## Hızlı başlangıç
@@ -668,14 +721,13 @@ Güvenlik açığı bildirmek için [SECURITY.md](SECURITY.md) dosyasına bakın
 <details>
 <summary><b>Hangi sistemlerde çalışır?</b></summary>
 
-Bu sürümde macOS (Apple Silicon, macOS 11+) ve Linux (x86_64 ve arm64; glibc 2.30+) paketleri yayımlandı. Intel Mac ve
-Windows paketleri bu sürümde yok. Her platformun kendi paketi ve kurulum adımları [Kurulum](#kurulum) bölümünde.
+macOS 11+ (Apple Silicon ve Intel), Linux (x86_64 ve arm64; glibc 2.30+) ve Windows 10/11 (x64; ARM64 deneysel). Her platformun kendi paketi ve kurulum adımları [Kurulum](#kurulum) bölümünde.
 </details>
 
 <details>
 <summary><b>Node, Python ya da başka bir program gerekir mi?</b></summary>
 
-Hayır. evren tek bir ikilidir. Paketle ya da taşınabilir arşivdeki `install.sh` kurucusuyla kurulur.
+Hayır. evren tek bir ikilidir. Tek satırlık komutla, paketle ya da taşınabilir arşivdeki kurucuyla kurulur.
 </details>
 
 <details>
@@ -883,22 +935,22 @@ Issues bölümünü kullanabilirsiniz.
 ## Sürümler
 
 Tüm sürümler, değişiklik notları ve SHA256 özetleri [Releases](https://github.com/evrencli/evrencli/releases) sayfasındadır.
-Son sürüm `0.2.0-alpha.9.2`: sunucu yoğunken daha sabırlı yeniden deneme, yarıda kesilen yanıtı Enter ile sürdürme, uzun
-oturumlarda daha erken özetleme ve `/model`'de sohbet edemeyen modellerin reddedilmesi.
+Son sürüm `0.2.0-alpha.9.3`: ilk Windows paketleri (.msi, .zip), Intel Mac paketi ve Windows için tek satırlık kurucu.
 
 ## Bilinen sınırlar
 
 - **Alfa sürüm.** Komutlar, ayarlar ve davranışlar sonraki sürümlerde değişebilir.
-- **Platformlar.** Yalnız macOS Apple Silicon ve Linux (x86_64, arm64) paketleri var. Intel Mac ve Windows paketleri bu
-  sürümde yok.
-- **İmzasız paketler.** macOS paketleri Apple tarafından imzalanmamış ve onaylanmamış; Linux paketleri imzasız. SHA256
+- **Windows.** Komut sandbox'ı yoktur; komutlar yalnız izin sistemiyle denetlenir. x64 paketi Windows Server 2022'de sınandı;
+  gerçek mikrofon ve hoparlörle denenmedi. ARM64 paketi derlendi ama gerçek bir ARM cihazda çalıştırılmadı.
+- **Intel Mac.** Paket Apple Silicon üzerinde Rosetta ile sınandı, gerçek Intel Mac'te denenmedi.
+- **İmzasız paketler.** macOS paketleri Apple tarafından imzalanmamış ve onaylanmamış; Linux ve Windows paketleri imzasız. SHA256
   doğrulaması yapın.
-- **Canlı doğrulama.** `look`, web araçları, uzak MCP ve akıllı yönlendirme yalnız sahte API ile test edildi. Linux'ta
+- **Canlı doğrulama.** Web araçları, uzak MCP ve akıllı yönlendirme yalnız sahte API ile test edildi. Linux'ta
   sandbox ve ekran görüntüsü gerçek makinede denenmedi.
 - **Görseller** doğrudan ana modele verilmez ve panodan yapıştırma (Ctrl+V) yoktur; görseller `look` aracıyla metne
   çevrilerek kullanılır.
 - **Arayüz dili** bu sürümde yalnız Türkçe.
-- **Otomatik güncelleme** henüz yok; yeni sürümü Releases sayfasından indirip kurun (arşivde `sh install.sh --upgrade`).
+- **Otomatik güncelleme** henüz yok; yeni sürümü Releases sayfasından indirip kurun (tek satırlık kurucu Windows'ta kurulu sürümü yükseltir; macOS/Linux arşivinde `sh install.sh --upgrade`).
 - **Henüz kodda olmayanlar:** görseli doğrudan ana modele verme, güvenilmeyen içerik filtresi (prompt injection taraması),
   git worktree adaptörü.
 

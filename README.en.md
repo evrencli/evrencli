@@ -28,7 +28,7 @@ evren is a single binary that reads, edits and runs commands in your project. No
 > It works with your own EVREN API key; model calls spend credits from your account.
 
 > [!IMPORTANT]
-> This is an **alpha** release (`0.2.0-alpha.9.2`); commands, settings and behaviour may change in later releases. See
+> This is an **alpha** release (`0.2.0-alpha.9.3`); commands, settings and behaviour may change in later releases. See
 > [Known limitations](#known-limitations). **The user interface is in Turkish in this release.**
 
 <div align="center">
@@ -101,7 +101,7 @@ first.
 ### 03 · Approve — Nothing happens behind your back.
 
 When a tool call needs approval, a four-option card replaces the input box; file changes show a diff. Dangerous commands
-such as `git push` are asked in every mode. Commands run in a sandbox: seatbelt on macOS, bubblewrap on Linux.
+such as `git push` are asked in every mode. Commands run in a sandbox: seatbelt on macOS, bubblewrap on Linux (no sandbox on Windows).
 
 `evren --mode plan` · Diff preview → Yes → edited → Dangerous command: git push → No, stop
 
@@ -213,7 +213,7 @@ command or shortcut. Click a category name to open it.
 
 _A single binary, evren. Install it from a package or a portable archive; no Node, Python or other CLI is required._
 
-- **Install from a package or archive**: Install with the macOS `.pkg`, the Debian/Ubuntu `.deb`, or `install.sh` from the portable archive.
+- **Install from a package or archive**: Install with the macOS `.pkg`, the Debian/Ubuntu `.deb`, the Windows `.msi`, or the installer in the portable archive.
 - **Uninstall**: The uninstaller depends on the install method; ~/.evren is left untouched. — `evren logout`
 - **Version and help**: evren --version shows the version; evren --help and evren &lt;subcommand&gt; --help show usage. — `evren help` `--version` `-V` `--help` `-h`
 
@@ -492,12 +492,28 @@ _Your key is never written to disk, secret values are masked, and there is no te
 
 A single binary, installed with a package or a portable archive. Download from [GitHub Releases](https://github.com/evrencli/evrencli/releases/latest).
 
+**One-line install:**
+
+```sh
+# macOS, Linux
+curl -fsSL https://evrencli.github.io/install.sh | sh
+```
+
+```powershell
+# Windows (PowerShell)
+irm https://evrencli.github.io/install.ps1 | iex
+```
+
+**Or download a file yourself:**
+
 | System | Package | Portable archive |
 |---|---|---|
-| macOS, Apple Silicon (M1 and later, macOS 11+) | [`evren-0.2.0-alpha.9.2-aarch64-apple-darwin.pkg`](https://github.com/evrencli/evrencli/releases/latest/download/evren-0.2.0-alpha.9.2-aarch64-apple-darwin.pkg) | [`evren-0.2.0-alpha.9.2-aarch64-apple-darwin.tar.gz`](https://github.com/evrencli/evrencli/releases/latest/download/evren-0.2.0-alpha.9.2-aarch64-apple-darwin.tar.gz) |
-| Linux x86_64 (glibc 2.30+: Debian 11+, Ubuntu 20.04+ …) | [`evren-0.2.0-alpha.9.2-x86_64-unknown-linux-gnu.deb`](https://github.com/evrencli/evrencli/releases/latest/download/evren-0.2.0-alpha.9.2-x86_64-unknown-linux-gnu.deb) | [`evren-0.2.0-alpha.9.2-x86_64-unknown-linux-gnu.tar.gz`](https://github.com/evrencli/evrencli/releases/latest/download/evren-0.2.0-alpha.9.2-x86_64-unknown-linux-gnu.tar.gz) |
-| Linux arm64 (same distributions) | [`evren-0.2.0-alpha.9.2-aarch64-unknown-linux-gnu.deb`](https://github.com/evrencli/evrencli/releases/latest/download/evren-0.2.0-alpha.9.2-aarch64-unknown-linux-gnu.deb) | [`evren-0.2.0-alpha.9.2-aarch64-unknown-linux-gnu.tar.gz`](https://github.com/evrencli/evrencli/releases/latest/download/evren-0.2.0-alpha.9.2-aarch64-unknown-linux-gnu.tar.gz) |
-| Intel Mac, Windows | Not available in this release | — |
+| macOS, Apple Silicon (M1 and later, macOS 11+) | [`evren-0.2.0-alpha.9.3-aarch64-apple-darwin.pkg`](https://github.com/evrencli/evrencli/releases/latest/download/evren-0.2.0-alpha.9.3-aarch64-apple-darwin.pkg) | [`evren-0.2.0-alpha.9.3-aarch64-apple-darwin.tar.gz`](https://github.com/evrencli/evrencli/releases/latest/download/evren-0.2.0-alpha.9.3-aarch64-apple-darwin.tar.gz) |
+| macOS, Intel (macOS 11+) | [`evren-0.2.0-alpha.9.3-x86_64-apple-darwin.pkg`](https://github.com/evrencli/evrencli/releases/latest/download/evren-0.2.0-alpha.9.3-x86_64-apple-darwin.pkg) | [`evren-0.2.0-alpha.9.3-x86_64-apple-darwin.tar.gz`](https://github.com/evrencli/evrencli/releases/latest/download/evren-0.2.0-alpha.9.3-x86_64-apple-darwin.tar.gz) |
+| Linux x86_64 (glibc 2.30+: Debian 11+, Ubuntu 20.04+ …) | [`evren-0.2.0-alpha.9.3-x86_64-unknown-linux-gnu.deb`](https://github.com/evrencli/evrencli/releases/latest/download/evren-0.2.0-alpha.9.3-x86_64-unknown-linux-gnu.deb) | [`evren-0.2.0-alpha.9.3-x86_64-unknown-linux-gnu.tar.gz`](https://github.com/evrencli/evrencli/releases/latest/download/evren-0.2.0-alpha.9.3-x86_64-unknown-linux-gnu.tar.gz) |
+| Linux arm64 (same distributions) | [`evren-0.2.0-alpha.9.3-aarch64-unknown-linux-gnu.deb`](https://github.com/evrencli/evrencli/releases/latest/download/evren-0.2.0-alpha.9.3-aarch64-unknown-linux-gnu.deb) | [`evren-0.2.0-alpha.9.3-aarch64-unknown-linux-gnu.tar.gz`](https://github.com/evrencli/evrencli/releases/latest/download/evren-0.2.0-alpha.9.3-aarch64-unknown-linux-gnu.tar.gz) |
+| Windows x64 (Windows 10/11) | [`evren-0.2.0-alpha.9.3-x86_64-pc-windows-msvc.msi`](https://github.com/evrencli/evrencli/releases/latest/download/evren-0.2.0-alpha.9.3-x86_64-pc-windows-msvc.msi) | [`evren-0.2.0-alpha.9.3-x86_64-pc-windows-msvc.zip`](https://github.com/evrencli/evrencli/releases/latest/download/evren-0.2.0-alpha.9.3-x86_64-pc-windows-msvc.zip) |
+| Windows ARM64 (experimental) | [`evren-0.2.0-alpha.9.3-aarch64-pc-windows-msvc.msi`](https://github.com/evrencli/evrencli/releases/latest/download/evren-0.2.0-alpha.9.3-aarch64-pc-windows-msvc.msi) | [`evren-0.2.0-alpha.9.3-aarch64-pc-windows-msvc.zip`](https://github.com/evrencli/evrencli/releases/latest/download/evren-0.2.0-alpha.9.3-aarch64-pc-windows-msvc.zip) |
 
 ### 1. Verify the download
 
@@ -511,14 +527,19 @@ grep 'aarch64-apple-darwin.pkg$' SHA256SUMS.txt | shasum -a 256 -c
 grep 'x86_64-unknown-linux-gnu.deb$' SHA256SUMS.txt | sha256sum -c
 ```
 
-You should see `OK`. On Linux, to check every file you downloaded at once: `sha256sum -c --ignore-missing SHA256SUMS.txt`.
+```powershell
+# Windows
+(Get-FileHash evren-0.2.0-alpha.9.3-x86_64-pc-windows-msvc.msi).Hash -eq (Select-String 'x86_64-pc-windows-msvc.msi$' SHA256SUMS.txt).Line.Split()[0]
+```
+
+You should see `OK` (`True` on Windows). On Linux, to check every file you downloaded at once: `sha256sum -c --ignore-missing SHA256SUMS.txt`.
 
 ### 2a. macOS
 
 **Package (recommended):** double-click the `.pkg`, or install from the terminal:
 
 ```sh
-sudo installer -pkg evren-0.2.0-alpha.9.2-aarch64-apple-darwin.pkg -target /
+sudo installer -pkg evren-0.2.0-alpha.9.3-aarch64-apple-darwin.pkg -target /   # use the x86_64 file on an Intel Mac
 ```
 
 `evren` is installed as `/usr/local/bin/evren`.
@@ -531,8 +552,8 @@ sudo installer -pkg evren-0.2.0-alpha.9.2-aarch64-apple-darwin.pkg -target /
 **Archive (no admin rights needed):**
 
 ```sh
-tar xzf evren-0.2.0-alpha.9.2-aarch64-apple-darwin.tar.gz
-cd evren-0.2.0-alpha.9.2-aarch64-apple-darwin
+tar xzf evren-0.2.0-alpha.9.3-aarch64-apple-darwin.tar.gz
+cd evren-0.2.0-alpha.9.3-aarch64-apple-darwin
 sh install.sh            # ~/.local/bin/evren; adds a PATH line to your shell profile once
 ```
 
@@ -541,7 +562,7 @@ sh install.sh            # ~/.local/bin/evren; adds a PATH line to your shell pr
 **Debian / Ubuntu package:**
 
 ```sh
-sudo apt install ./evren-0.2.0-alpha.9.2-x86_64-unknown-linux-gnu.deb   # use the aarch64 file for arm64
+sudo apt install ./evren-0.2.0-alpha.9.3-x86_64-unknown-linux-gnu.deb   # use the aarch64 file for arm64
 ```
 
 `apt` installs the audio dependency `libasound2` (`libasound2t64` on Ubuntu 24.04 and later) for you.
@@ -549,26 +570,58 @@ sudo apt install ./evren-0.2.0-alpha.9.2-x86_64-unknown-linux-gnu.deb   # use th
 **Archive (other distributions, no admin rights needed):**
 
 ```sh
-tar xzf evren-0.2.0-alpha.9.2-x86_64-unknown-linux-gnu.tar.gz
-cd evren-0.2.0-alpha.9.2-x86_64-unknown-linux-gnu
+tar xzf evren-0.2.0-alpha.9.3-x86_64-unknown-linux-gnu.tar.gz
+cd evren-0.2.0-alpha.9.3-x86_64-unknown-linux-gnu
 sh install.sh            # ~/.local/bin/evren
 ```
 
 With the archive, the ALSA library must be installed (`libasound2`; `alsa-lib` on Fedora). Installing `bubblewrap` is
 recommended for the command sandbox.
 
+### 2c. Windows
+
+**One line (recommended, no admin rights needed):** run in PowerShell. It downloads the package, verifies SHA256 and updates PATH:
+
+```powershell
+irm https://evrencli.github.io/install.ps1 | iex
+```
+
+**Package:** double-click the `.msi`, or install from the terminal (needs admin rights):
+
+```powershell
+msiexec /i evren-0.2.0-alpha.9.3-x86_64-pc-windows-msvc.msi
+```
+
+**Archive (no admin rights needed):**
+
+```powershell
+Expand-Archive evren-0.2.0-alpha.9.3-x86_64-pc-windows-msvc.zip .
+cd evren-0.2.0-alpha.9.3-x86_64-pc-windows-msvc
+powershell -ExecutionPolicy Bypass -File .\install.ps1
+```
+
+> [!WARNING]
+> Windows packages are not signed yet, so Windows may show an “unknown publisher” warning. Continue only if the SHA256 check
+> passes. The ARM64 packages have not been tried on a real ARM device.
+
+To remove a one-line or archive install:
+
+```powershell
+& ([scriptblock]::Create((irm https://evrencli.github.io/install.ps1))) -Uninstall
+```
+
 ### 3. Check the installation
 
 **Open a new terminal** (PATH changes only show up in a new terminal):
 
 ```sh
-evren --version          # evren 0.2.0-alpha.9.2
+evren --version          # evren 0.2.0-alpha.9.3
 evren doctor             # environment check; stays offline
 ```
 
 `install.sh` options: `--prefix DIR`, `--no-modify-path`, `--dry-run`, `--upgrade`, `--uninstall`.
 Uninstall: macOS package `sudo sh /usr/local/share/evren/uninstall.sh`, Linux package `sudo apt remove evren`,
-archive `sh install.sh --uninstall`. The `~/.evren` folder is not removed; running `evren logout` first is recommended.
+archive `sh install.sh --uninstall`; on Windows, Settings › Apps for the .msi or `install.ps1 -Uninstall` for the archive. The `~/.evren` folder is not removed; running `evren logout` first is recommended.
 
 ## Quick start
 
@@ -668,15 +721,14 @@ To report a vulnerability, see [SECURITY.md](SECURITY.md).
 <details>
 <summary><b>Which systems does it run on?</b></summary>
 
-This release ships packages for macOS (Apple Silicon, macOS 11+) and Linux (x86_64 and arm64; glibc 2.30+). There are no
-Intel Mac or Windows packages in this release. Each platform's package and install steps are under
+macOS 11+ (Apple Silicon and Intel), Linux (x86_64 and arm64; glibc 2.30+) and Windows 10/11 (x64; ARM64 is experimental). Each platform's package and install steps are under
 [Installation](#installation).
 </details>
 
 <details>
 <summary><b>Do I need Node, Python or any other program?</b></summary>
 
-No. evren is a single binary. Install it with a package or with the `install.sh` installer in the portable archive.
+No. evren is a single binary. Install it with the one-line command, a package, or the installer in the portable archive.
 </details>
 
 <details>
@@ -883,21 +935,21 @@ suggestions.
 ## Releases
 
 All releases, release notes and SHA256 digests are on the [Releases](https://github.com/evrencli/evrencli/releases) page.
-Latest: `0.2.0-alpha.9.2` — more patient retries while the server is busy, resuming an interrupted reply with Enter, earlier
-summarising in long sessions, and `/model` rejecting models that cannot chat.
+Latest: `0.2.0-alpha.9.3` — first Windows packages (.msi, .zip), an Intel Mac package, and a one-line installer for Windows.
 
 ## Known limitations
 
 - **Alpha release.** Commands, settings and behaviour may change in later releases.
-- **Platforms.** Only macOS Apple Silicon and Linux (x86_64, arm64) packages. No Intel Mac or Windows packages in this
-  release.
-- **Unsigned packages.** macOS packages are not signed or notarized by Apple; Linux packages are unsigned. Verify SHA256.
-- **Live verification.** `look`, the web tools, remote MCP and smart routing are tested against a mock API only. The Linux
+- **Windows.** There is no command sandbox; commands are controlled by the permission system only. The x64 package was tested
+  on Windows Server 2022, not with a real microphone and speaker. The ARM64 package was built but not run on a real ARM device.
+- **Intel Mac.** Tested with Rosetta on Apple Silicon, not on a real Intel Mac.
+- **Unsigned packages.** macOS packages are not signed or notarized by Apple; Linux and Windows packages are unsigned. Verify SHA256.
+- **Live verification.** The web tools, remote MCP and smart routing are tested against a mock API only. The Linux
   sandbox and screenshots have not been tried on real hardware.
 - **Images** are not passed directly to the main model and there is no clipboard paste (Ctrl+V); images are turned into
   text with the `look` tool.
 - **Interface language** is Turkish only in this release.
-- **No auto-update** yet; download new releases from the Releases page (archive: `sh install.sh --upgrade`).
+- **No auto-update** yet; download new releases from the Releases page (the one-line installer upgrades an existing install on Windows; macOS/Linux archive: `sh install.sh --upgrade`).
 - **Not in the code yet:** passing images directly to the main model, an untrusted-content filter (prompt-injection
   scanning), a git worktree adapter.
 
